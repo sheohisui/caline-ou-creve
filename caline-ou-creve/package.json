@@ -1,0 +1,16 @@
+{
+  "name": "caline-ou-creve",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CÂLINE OU CRÈVE — survival arcade roguelite où câliner ton chien est la seule façon de survivre.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.10"
+  }
+}
